@@ -21,8 +21,3 @@ This is a standard M3U playlist. To use it, ensure your IPTV application support
   5. Once the playlist have been Generated, copy the link from the Generated Link and use it on any player you have.
   6. In OTT Navigator or other players, change localhost:7860 to your ip:7860.
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-#### Note about playlist-2.m3u8
-Only m3u-playlist-proxy works for playlist-2.m3u8 at the moment. I need to figure out how to extract the full playlist from DaddyLiveHD: https://dlhd.pk/24-7-channels.php
-to make it work with m3u-playlist-proxy.
-
-Playlist-2.m3u8 works with m3u-playlist-proxy again.
