@@ -1,6 +1,6 @@
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 #### dlstreams-pk.m3u8 playlist
-- To use thedaddy.m3u8 playlist, you need EasyProxy to make it work! https://github.com/realbestia1/EasyProxy
+- To use dlstreams-pk.m3u8 playlist, you need EasyProxy to make it work! https://github.com/realbestia1/EasyProxy
 - 1. Install EasyProxy to docker in cmd: docker run -d -p 7860:7860 -v ./data:/data --name EasyProxy ghcr.io/realbestia1/easyproxy:latest
   2. After installing EasyProxy, go to http://localhost:7860
   3. Next, go to Playlist Builder.
